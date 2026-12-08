@@ -1,0 +1,1 @@
+A library organizes books into categories. Readers borrow novels and return them before the due date. Librarians help visitors locate useful reading materials.

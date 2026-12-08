@@ -1,0 +1,69 @@
+[
+  {
+    "source": "01_exact_copy.txt",
+    "score": 100,
+    "word_cosine": 100.0,
+    "char_cosine": 100.0,
+    "fuzzy": 100.0,
+    "query_5gram_overlap": 100.0,
+    "flag": true,
+    "passages": [
+      {
+        "input_passage": "solar panels convert sunlight into electricity using photovoltaic cells",
+        "source_passage": "solar panels convert sunlight into electricity using photovoltaic cells",
+        "similarity": 100.0
+      },
+      {
+        "input_passage": "battery storage allows households to use stored energy after sunset",
+        "source_passage": "battery storage allows households to use stored energy after sunset",
+        "similarity": 100.0
+      },
+      {
+        "input_passage": "regular maintenance improves the reliability of a solar installation",
+        "source_passage": "regular maintenance improves the reliability of a solar installation",
+        "similarity": 100.0
+      }
+    ]
+  },
+  {
+    "source": "02_partial_copy.txt",
+    "score": 62.5,
+    "word_cosine": 47.2,
+    "char_cosine": 50.38,
+    "fuzzy": 69.73,
+    "query_5gram_overlap": 62.5,
+    "flag": true,
+    "passages": [
+      {
+        "input_passage": "solar panels convert sunlight into electricity using photovoltaic cells",
+        "source_passage": "solar panels convert sunlight into electricity using photovoltaic cells",
+        "similarity": 100.0
+      },
+      {
+        "input_passage": "battery storage allows households to use stored energy after sunset",
+        "source_passage": "battery storage allows households to use stored energy after sunset",
+        "similarity": 100.0
+      }
+    ]
+  },
+  {
+    "source": "03_related_topic.txt",
+    "score": 13.34,
+    "word_cosine": 3.76,
+    "char_cosine": 12.82,
+    "fuzzy": 40.31,
+    "query_5gram_overlap": 0.0,
+    "flag": false,
+    "passages": []
+  },
+  {
+    "source": "04_unrelated.txt",
+    "score": 11.66,
+    "word_cosine": 3.17,
+    "char_cosine": 4.06,
+    "fuzzy": 44.51,
+    "query_5gram_overlap": 0.0,
+    "flag": false,
+    "passages": []
+  }
+]

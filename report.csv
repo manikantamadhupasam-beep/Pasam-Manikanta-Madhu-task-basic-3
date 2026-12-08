@@ -1,0 +1,5 @@
+source,score,word_cosine,char_cosine,fuzzy,query_5gram_overlap,flag
+01_exact_copy.txt,100,100.0,100.0,100.0,100.0,True
+02_partial_copy.txt,62.5,47.2,50.38,69.73,62.5,True
+03_related_topic.txt,13.34,3.76,12.82,40.31,0.0,False
+04_unrelated.txt,11.66,3.17,4.06,44.51,0.0,False

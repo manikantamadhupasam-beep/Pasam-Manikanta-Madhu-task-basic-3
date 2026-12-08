@@ -1,0 +1,18 @@
+test_empty (test_project.CheckerTests.test_empty) ... ok
+test_html_escape (test_project.CheckerTests.test_html_escape) ... ok
+test_identical (test_project.CheckerTests.test_identical) ... ok
+test_invalid_sources (test_project.CheckerTests.test_invalid_sources) ... ok
+test_normalization (test_project.CheckerTests.test_normalization) ... ok
+test_oversize (test_project.CheckerTests.test_oversize) ... ok
+test_partial (test_project.CheckerTests.test_partial) ... ok
+test_report (test_project.CheckerTests.test_report) ... ok
+test_short_valid (test_project.CheckerTests.test_short_valid) ... ok
+test_threshold (test_project.CheckerTests.test_threshold) ... ok
+test_unrelated (test_project.CheckerTests.test_unrelated) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.014s
+
+OK
+
+3 HTTP checks passed (GET, valid POST, invalid POST).
